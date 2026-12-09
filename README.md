@@ -1,16 +1,12 @@
 # HWA-Dehradun
-This is the repository for "Long-term evaluation of a city-scale sterilisation programme in Dehradun shows reduced free-roaming dog density"
+This is the repository for "Sustained high-coverage sterilisation and its relationship with free-roaming dog density in Dehradun, India"
 Authors: Sarah Erskine et al.
 
 
 # Overview
 
-This project analyses ~10 years of longitudinal survey data from Dehradun, India, where a large-scale Animal Birth Control (ABC) programme has sterilised over 56,000 dogs since 2016.
-The aim is to test whether increasing sterilisation coverage is associated with:
-
-* Reduced dog population density
-* Reduced reproduction
-* Improved welfare indicators
+This project analyses ~10 years of longitudinal survey data from Dehradun, India, where a large-scale Animal Birth Control (ABC) programme has sterilised over 53,000 dogs since 2016.
+The aim is to test whether increasing sterilisation coverage is associated with reduced street dog population density
 
 
 # Repository contents 
