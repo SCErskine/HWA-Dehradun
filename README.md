@@ -62,7 +62,7 @@ Effects are reported as the percentage change in dogs per km for a 10 percentage
 Requirements: R with the packages `brms`, `dplyr`, `ggplot2`, `patchwork` and `readxl`, and a working Stan installation (`rstan` or `cmdstanr`).
 
 1. Download the repository and set it as the R working directory.
-2. Load the data and tidy the column names. The header `Total Known` in the spreadsheet has a trailing space, which the scripts do not expect:
+2. Load the data
 
    ```r
    library(readxl)
@@ -87,7 +87,7 @@ See the paper for full results and interpretation.
 
 ## Citation
 
-Please cite the paper (reference to be added on publication).
+(reference to be added on publication).
 
 ## Contact
 
