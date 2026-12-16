@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "HWA-Dehradun: data and code for sterilisation coverage and free-roaming dog density in Dehradun, India"
+type: software
+authors:
+  - family-names: "Erskine"
+    given-names: "Sarah"
+    orcid: "https://orcid.org/0009-0009-5815-0531"
+    affiliation: "University of Cambridge; Humane World for Animals"
+  - family-names: "Brill"
+    given-names: "George"
+    orcid: "https://orcid.org/0000-0001-6473-5995"
+    affiliation: "University of Cambridge; Humane World for Animals"
+  - family-names: "Kumar"
+    given-names: "Ashok"
+    affiliation: "Humane World for Animals"
+  - family-names: "Kirmoliya"
+    given-names: "Kiran Singh"
+    affiliation: "Humane World for Animals"
+  - family-names: "Rawat"
+    given-names: "Sanjay"
+    affiliation: "Humane World for Animals"
+  - family-names: "Painuly"
+    given-names: "Bimmy"
+    affiliation: "Humane World for Animals"
+  - family-names: "Jha"
+    given-names: "Abhinandan Kumar"
+    affiliation: "Humane World for Animals"
+  - family-names: "Kumar"
+    given-names: "Neeraj"
+    affiliation: "Humane World for Animals"
+  - family-names: "Goswami"
+    given-names: "Shiv Prakash Giri"
+    affiliation: "Humane World for Animals"
+  - family-names: "Chaudhari"
+    given-names: "Amit"
+    orcid: "https://orcid.org/0000-0002-1542-774X"
+    affiliation: "Humane World for Animals"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/SCErskine/HWA-Dehradun"
+keywords:
+  - free-roaming dogs
+  - sterilisation
+  - animal birth control
+  - Bayesian
+  - India
