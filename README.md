@@ -85,9 +85,7 @@ Run the main script once for each time control (`"linear"`, `"categorical"` and 
 
 See the paper for full results and interpretation.
 
-## Citation
 
-(reference to be added on publication).
 
 ## Contact
 
